@@ -1,2 +1,7 @@
-# python-semana1
-projeto simples de python para reaprender e se atualizar sobre o assunto
+# Python: estudos da semana 1
+
+Exercícios de Python do curso, feitos dia a dia.
+
+- dia1: primeiro programa
+- dia2: variáveis, tipos e contas
+- dia3: decisões com if/elif/else
